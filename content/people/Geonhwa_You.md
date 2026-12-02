@@ -2,7 +2,7 @@
 title = "Geonhwa You"
 date = "2026-04-01"
 teams = ["Students"]
-banner = "img/people/유건화_박사과정.jpg"
+banner = "img/people/유건화_박사과정.png"
 email = "gh_y@yonsei.ac.kr"
 job = "Ph.D. student"
 phone = ""
